@@ -12,6 +12,9 @@ export async function generateStaticParams() {
   }));
 }
 ```
+```bash
+$ npm run build
+```
 
 
 ![image](https://github.com/MinJeung-Kim/Roxie-Blog/assets/79193369/a39c42d8-2785-4632-93c5-7f369fb1061b)
