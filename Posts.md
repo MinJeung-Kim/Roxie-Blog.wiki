@@ -13,8 +13,9 @@
 ```
 
 ### `GET` /posts
+- get all posts  
+
 Response `200`
-- get all posts
 ```
 {
   [post, post, ...]
@@ -22,8 +23,52 @@ Response `200`
 ```
 
 ### `GET` /posts/:id
+- get post by id  
+
 Response `200`
-- get post by id
+```
+{
+  post
+}
+```
+
+### `POST` /posts
+- creating new post 
+
+Request 
+```
+{
+  id,
+  title,
+  description,
+  category,
+  content,
+  image,
+}
+```
+
+Response `201`
+```
+{
+  post
+}
+```
+
+### `PUT` /posts/:id
+- updating post  
+
+Request
+```
+{
+  id,
+  title,
+  description,
+  category,
+  content,
+  image,
+}
+```
+Response `200`
 ```
 {
   post
