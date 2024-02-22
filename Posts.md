@@ -74,3 +74,7 @@ Response `200`
   post
 }
 ```
+### `DELETE` /posts/:id
+- deleting post 
+
+Response `204` 
