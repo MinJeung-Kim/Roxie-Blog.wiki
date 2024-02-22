@@ -5,5 +5,5 @@ Welcome to the Roxie-Blog wiki!
   - [이메일 전송 로직](https://github.com/MinJeung-Kim/Roxie-Blog/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A0%84%EC%86%A1-%EB%A1%9C%EC%A7%81)
 - [V2](https://github.com/MinJeung-Kim/Roxie-Blog/wiki/V2)
 - [V3](https://github.com/MinJeung-Kim/Roxie-Blog/wiki/V3)
-  - Rest API Spec
+  - **Rest API Spec**
     - [Posts](https://github.com/MinJeung-Kim/Roxie-Blog/wiki/Posts)
