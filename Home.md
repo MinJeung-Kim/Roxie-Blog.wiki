@@ -6,4 +6,4 @@ Welcome to the Roxie-Blog wiki!
 - [V2](https://github.com/MinJeung-Kim/Roxie-Blog/wiki/V2)
 - [V3](https://github.com/MinJeung-Kim/Roxie-Blog/wiki/V3)
   - Rest API Spec
-    - [Posts]()
+    - [Posts](https://github.com/MinJeung-Kim/Roxie-Blog/wiki/Posts)
